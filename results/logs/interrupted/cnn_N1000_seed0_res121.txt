@@ -1,0 +1,4 @@
+[cnn_N1000_seed0_res121] params=2,057,217  epochs~80
+[cnn_N1000_seed0_res121] step   200  train 0.1402  test 0.0977  (454s)
+[cnn_N1000_seed0_res121] step   400  train 0.0939  test 0.0908  (899s)
+[cnn_N1000_seed0_res121] step   600  train 0.0890  test 0.0885  (1435s)

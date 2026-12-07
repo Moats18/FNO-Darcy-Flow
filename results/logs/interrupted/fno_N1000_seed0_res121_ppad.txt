@@ -1,0 +1,3 @@
+[fno_N1000_seed0_res121_ppad] params=2,368,001  epochs~80
+[fno_N1000_seed0_res121_ppad] step   200  train 0.1313  test 0.0450  (454s)
+[fno_N1000_seed0_res121_ppad] step   400  train 0.0373  test 0.0343  (884s)

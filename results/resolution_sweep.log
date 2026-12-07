@@ -1,0 +1,10 @@
+start fno_N1000_seed0_res31_ppad Sat Dec  5 16:50:29 CST 2026
+start cnn_N1000_seed0_res31 Sat Dec  5 16:50:29 CST 2026
+done  cnn_N1000_seed0_res31 Sat Dec  5 17:00:21 CST 2026 exit=0
+start cnn_N1000_seed0_res121 Sat Dec  5 17:00:21 CST 2026
+done  fno_N1000_seed0_res31_ppad Sat Dec  5 17:03:06 CST 2026 exit=0
+start fno_N1000_seed0_res121_ppad Sat Dec  5 17:03:06 CST 2026
+skip fno_N1000_seed0_res31_ppad
+skip cnn_N1000_seed0_res31
+start fno_N1000_seed0_res121_ppad Sun Dec  6 12:41:08 CST 2026
+start cnn_N1000_seed0_res121 Sun Dec  6 12:41:08 CST 2026
